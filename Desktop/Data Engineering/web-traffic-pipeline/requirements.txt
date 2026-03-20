@@ -1,0 +1,16 @@
+# Manipulation des données
+pandas>=2.0.0
+numpy>=1.24.0
+ 
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+ 
+# Format Parquet (lecture/écriture columnar Big Data)
+pyarrow>=12.0.0
+ 
+# AWS SDK Python — connexion et upload vers Amazon S3
+boto3>=1.26.0
+ 
+# Simulation S3 locale pour les tests (mode simulation uniquement)
+moto[s3]>=4.0.0
