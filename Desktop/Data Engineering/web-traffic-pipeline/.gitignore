@@ -14,3 +14,4 @@ __pycache__/
 # Données lourdes
 storage/
 *.db
+data-pipeline-user_accessKeys.csv
