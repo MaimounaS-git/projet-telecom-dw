@@ -1,23 +1,16 @@
+# Ignorer tout ce qui est hors du dossier repo
+../
+
 # macOS
 .DS_Store
-.localized
-*.DS_Store
+**/.DS_Store
 
 # Python
 __pycache__/
 *.pyc
-*.pyo
 .venv/
-*.egg-info/
 .ipynb_checkpoints/
 
-# Données générées localement (trop lourdes pour GitHub)
+# Données lourdes
 storage/
 *.db
-ip_visits_all.parquet
-ip_visits_resolved.parquet
-
-# Fichiers hors du projet
-../
-../../
-../../../
